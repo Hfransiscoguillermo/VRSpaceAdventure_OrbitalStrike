@@ -614,6 +614,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4062762184210033034}
   - component: {fileID: 2278282318414358513}
+  - component: {fileID: 2990483327366342469}
   m_Layer: 0
   m_Name: Boss_Dreadnought
   m_TagString: Untagged
@@ -658,6 +659,7 @@ MonoBehaviour:
   horizontalRange: 13.5
   verticalRange: 5.5
   baseMoveSpeed: 1.5
+  baseRotationSpeed: 16
   postVolleySlowDuration: 1.4
   postVolleyMoveMultiplier: 0.35
   coreBreakStaggerDuration: 1.2
@@ -667,8 +669,108 @@ MonoBehaviour:
   secondaryObstaclePrefab: {fileID: 7529666565326096621, guid: ddcb55e31b5400244afea97ea9bcd8c4, type: 3}
   asteroidRatioInVolley: 0.25
   extraProjectilesPerVolley: 1
+  enableMicroDash: 1
+  microDashDistance: 5.5
+  microDashDuration: 0.45
   speedBoostPerDestroyedCore: 0.12
   fireRateBoostPerDestroyedCore: 0.1
+--- !u!82 &2990483327366342469
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7071821844003148731}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 8300000, guid: fd1c05a931939684a8d68b6f61e594d9, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.585
+  m_Pitch: -0.89
+  Loop: 1
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 2.01
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 1
+  BypassEffects: 1
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.0035833332
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0.706
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &7722944412220339585
 GameObject:
   m_ObjectHideFlags: 0
